@@ -1,2 +1,17 @@
-# My-first-python-project-
-My first python project as a Data Science Student
+# My First Python Project
+
+Hello! I am a B.Sc. Data Science student.
+
+## About Me
+- I am learning Python.
+- I am learning Data Science.
+- I am preparing for Hackathons.
+
+## Skills I Am Learning
+- Python
+- Excel
+- GitHub
+- Data Analysis
+
+## My Goal
+To become a Data Scientist and participate in Hackathons.
